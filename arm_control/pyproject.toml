@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "arm-control"
+version = "0.1.0"
+description = "xArm7 本体控制"
+requires-python = ">=3.11"
+dependencies = ["xarm-python-sdk==1.18.21"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/arm_control"]
